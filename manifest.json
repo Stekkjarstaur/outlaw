@@ -1,0 +1,1 @@
+{"name": "Outlaw", "short_name": "Outlaw", "start_url": ".", "display": "fullscreen", "orientation": "any", "background_color": "#0a0710", "theme_color": "#1b0b3a", "icons": [{"src": "icon.png", "sizes": "512x512", "type": "image/png"}]}
